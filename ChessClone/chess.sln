@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "logic", "logic\logic.csproj", "{F2F34DF7-AE50-40F0-8595-C9E41F5C0599}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ILogic", "ILogic\ILogic.csproj", "{676231C5-E9EB-41AE-B4BA-052C4667EB8D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleChess", "ConsoleChess\ConsoleChess.csproj", "{F1DB7F4B-3955-4FCD-A6E7-23F6B9ED754C}"
+	ProjectSection(ProjectDependencies) = postProject
+		{34811065-6BDB-4149-AEF7-012C6251EA26} = {34811065-6BDB-4149-AEF7-012C6251EA26}
+		{676231C5-E9EB-41AE-B4BA-052C4667EB8D} = {676231C5-E9EB-41AE-B4BA-052C4667EB8D}
+		{F2F34DF7-AE50-40F0-8595-C9E41F5C0599} = {F2F34DF7-AE50-40F0-8595-C9E41F5C0599}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Globols", "Globols\Globols.csproj", "{34811065-6BDB-4149-AEF7-012C6251EA26}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChessWpf", "ChessWpf\ChessWpf.csproj", "{81AFEE91-2E01-43D6-A37B-F4F25C1DB48A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F2F34DF7-AE50-40F0-8595-C9E41F5C0599}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2F34DF7-AE50-40F0-8595-C9E41F5C0599}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2F34DF7-AE50-40F0-8595-C9E41F5C0599}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2F34DF7-AE50-40F0-8595-C9E41F5C0599}.Release|Any CPU.Build.0 = Release|Any CPU
+		{676231C5-E9EB-41AE-B4BA-052C4667EB8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{676231C5-E9EB-41AE-B4BA-052C4667EB8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{676231C5-E9EB-41AE-B4BA-052C4667EB8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{676231C5-E9EB-41AE-B4BA-052C4667EB8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1DB7F4B-3955-4FCD-A6E7-23F6B9ED754C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1DB7F4B-3955-4FCD-A6E7-23F6B9ED754C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1DB7F4B-3955-4FCD-A6E7-23F6B9ED754C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1DB7F4B-3955-4FCD-A6E7-23F6B9ED754C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{34811065-6BDB-4149-AEF7-012C6251EA26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34811065-6BDB-4149-AEF7-012C6251EA26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34811065-6BDB-4149-AEF7-012C6251EA26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34811065-6BDB-4149-AEF7-012C6251EA26}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81AFEE91-2E01-43D6-A37B-F4F25C1DB48A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81AFEE91-2E01-43D6-A37B-F4F25C1DB48A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81AFEE91-2E01-43D6-A37B-F4F25C1DB48A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81AFEE91-2E01-43D6-A37B-F4F25C1DB48A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
